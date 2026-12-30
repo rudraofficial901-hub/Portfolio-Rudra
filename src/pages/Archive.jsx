@@ -16,7 +16,7 @@ const allProjects = [
 
   {
     id: 2,
-    title: 'Clean + B-roll',
+    title: 'Clean-B-roll',
     description: 'Behind the scenes edit',
     videoSrc: '/Client Work/Clean-B-roll.mp4',
     orientation: 'vertical',
